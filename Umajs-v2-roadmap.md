@@ -4,7 +4,7 @@
 * Aspect 简化，仅保留 around，使用 @Around 进行装饰
 > 依旧提供 middlewareToAround 方法
 >
-> 框架系统 Middleware 装饰器
+> 框架提供 Middleware 装饰器
 ```js
 const Middleware = middlewareToAround(middleware);
 ```
