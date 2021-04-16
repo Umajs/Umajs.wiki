@@ -8,5 +8,7 @@
 >
 > Around、Inject 等装饰器仅支持函数引用
 * Result 加上范型，供返回使用
+* 插件
+> 提供外挂方法支持 egg、think 等其它插件
 
 目前 deno 版基本实现 [uma-deno](https://github.com/Umajs/umajs-deno)
