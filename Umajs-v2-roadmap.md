@@ -2,6 +2,8 @@
 
 * Router 路由保留装饰器路由，移除默认路由，降低路由的理解
 * Aspect 简化，仅保留 around，使用 @Around 进行装饰
+> 移除 before， after, afterReturing, afterThrowing
+>
 > 依旧提供 middlewareToAround 方法
 >
 > 框架提供 Middleware 装饰器
@@ -14,6 +16,11 @@ const Middleware = middlewareToAround(middleware);
 > 不强制文件命名，因此路由仅支持 Path 路由，不再支持默认路由
 >
 > Around、Inject 等装饰器仅支持函数引用
+```js
+@Around(fn)
+@Inject(clazz)
+```
+
 * Result 加上范型，供返回使用
 * 插件
 > 提供外挂方法支持 egg、think 等其它插件
