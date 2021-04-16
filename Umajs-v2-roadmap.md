@@ -2,6 +2,13 @@
 
 * Router 路由保留装饰器路由，移除默认路由，降低路由的理解
 * Aspect 简化，仅保留 around，使用 @Around 进行装饰
+> 依旧提供 middlewareToAround 方法
+>
+> 框架系统 Middleware 装饰器
+```js
+const Middleware = middlewareToAround(middleware);
+```
+
 * Router 代码重构，只负责 URL 处理及匹配
 * Loader 优化，不再强制文件命名
 > 不强制文件命名，因此路由仅支持 Path 路由，不再支持默认路由
