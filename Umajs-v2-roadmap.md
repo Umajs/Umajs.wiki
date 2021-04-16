@@ -24,6 +24,8 @@ const Middleware = middlewareToAround(middleware);
 
 * Router 代码重构，只负责 URL 处理及匹配
 * Loader 优化，不再强制文件命名
+> 只需要特别加载 config 和 plugin
+>
 > 不强制文件命名，因此路由仅支持 Path 路由，不再支持默认路由
 >
 > Around、Inject 等装饰器仅支持函数引用
