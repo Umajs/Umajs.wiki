@@ -36,6 +36,8 @@ const Middleware = middlewareToAround(middleware);
 
 * Result 加上范型，供返回使用
 * 插件
-> 提供外挂方法支持 egg、think 等其它插件
+> 提供外挂方法支持 egg、think 等其它插件;丰富插件市场，提供Redis  MongoDB，MySQL集成插件
+
+* SSR同构解决方案：plugin-react-ssr
 
 目前 deno 版基本实现 [uma-deno](https://github.com/Umajs/umajs-deno)
