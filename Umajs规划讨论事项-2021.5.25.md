@@ -9,12 +9,13 @@
   > 当前Umajs模板引擎采用koa-view插件可集成ejs,swig等传统社区nodejs模板引擎作为页面渲染，在前端开发团队页面开发模式当前更倾向于使用MVVM前后端分离框架，React,Vue  。相比较nextjs egg-react-ssr高度封装的解决方案，目标umajs-react-ssr仅仅提供一个支持支持jsx和服务端渲染能力的模板引擎。
 
   实现方案思路：
-
   - 不默认路由，路由均通过controller由业务决定。
-  - 提供原始React+webpack原始配置语法
-  - 不提供在React中预获取服务端接口数据getInitProps钩子
-  - 提供SSR与CSR两种运行期间的降级方案
-  - 方便老项目升级，只需要修改入口文件，不提供依赖客户端的API
+  - MPA，页面组件之间默认代码隔离。
+  - 支持React中预获取方式为：服务端获取和静态方法getInitalProps
+  - 提供SSR与CSR两种模式动态切换
+  - 支持SSR缓存模式
+  - 自定义Html +SEO
+  - 轻量级，不提供依赖客户端的API，方便老项目升级。
 
   ```
   this.reactView('used-react-hooks',initProps,{cache:true,ssr:true})
