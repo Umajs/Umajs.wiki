@@ -9,7 +9,9 @@
   > 当前Umajs模板引擎采用koa-view插件可集成ejs,swig等传统社区nodejs模板引擎作为页面渲染，在前端开发团队页面开发模式当前更倾向于使用MVVM前后端分离框架，React,Vue  。相比较nextjs egg-react-ssr高度封装的解决方案，目标umajs-react-ssr仅仅提供一个支持支持jsx和服务端渲染能力的模板引擎。
 
   实现方案思路：
+
   - 不默认路由，路由均通过controller由业务决定。
+
   - MPA，页面组件之间默认代码隔离。
   - 支持React中预获取方式为：服务端获取和静态方法getInitalProps
   - 提供SSR与CSR两种模式动态切换
@@ -17,13 +19,23 @@
   - 自定义Html +SEO
   - 轻量级，不提供依赖客户端的API，方便老项目升级。
 
-  ```
-  this.reactView('used-react-hooks',initProps,{cache:true,ssr:true})
+  ```ts
+  this.reactView('index',initProps,{cache:true,ssr:true,useEngine:true})
   ```
 
 最终实现[umajs-react-ssr](https://github.com/Umajs/umajs-react-ssr)
 
-- umajs-vue-ssr [计划]
+​	待办：
+
+   - 自定义webpack配置方案
+
+     > 当无法满足时提供webpack自定义配置，目前想法框架不提供特别的字段配置，1、通过更目录下自定义webpack.client.config.js  和 webpack.server.config.js，采用原生webpack配置去合并框架配置。2、配置文件统一扫描webpack.config.js。
+
+  -  升级webpack5.0
+
+  -  打包优化，服务端渲染bundle和客户端共用可行性
+
+  -  服务端渲染动态部署，web页面组件更改无需node重启
 
 ## 插件
 
@@ -65,9 +77,7 @@ https://github.com/Umajs/Umajs/compare/v2
 
 
 
-## 分享计划
-- umajs+react前后端同构最佳实践
-- TODO
+
 
 
 
