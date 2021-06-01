@@ -1,0 +1,3 @@
+- 严格controller路由method统一返回机制，增加返回类型校验。
+- 约束controller和service中ctx的使用，比如在service中将ctx设置为readonly，让ctx在业务中变得更健康。
+- 新的统一返回机制Response，参考farrow.js。支持更多的返回类型且支持级联
