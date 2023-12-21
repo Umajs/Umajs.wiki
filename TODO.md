@@ -3,4 +3,4 @@
 - [ ] umajs-vue3-electron-boilerplate
 - [ ] umajs-react-electron-boilerplate
 - [ ] @umajs/plugin-redis 增强session会话能力
-- [ ] umajs-vue3-boilerplate && 文档
+- [ ] 支持fork子进程执行特殊任务能力 @张佳佳
